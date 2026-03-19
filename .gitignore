@@ -1,0 +1,74 @@
+    # =========================
+# Unity Generated Folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# =========================
+# IDE / Editor Folders
+# =========================
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# =========================
+# Unity Cache / Generated Files
+# =========================
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Unity Addressables / Cache
+# =========================
+ServerData/
+StreamingAssets/aa.meta
+StreamingAssets/aa/
+
+# =========================
+# Crash Reports
+# =========================
+sysinfo.txt
+
+# =========================
+# Visual Studio / Rider
+# =========================
+.vs/
+*.suo
+
+# =========================
+# Build Output
+# =========================
+windowsbuild/
+
+# =========================
+# Keep Important Files
+# =========================
+
+!Packages/
+!ProjectSettings/
+Assets/1.1 - FREE CASUAL PACK SFX
+
+Assets/Casual Game Sounds U6
+
+Assets/Neko Cat Free Edition
